@@ -1,6 +1,6 @@
 ⚽ Football Legends
 
-A football legends website showcasing 23 famous football players, their careers, achievements, and memorable moments.
+A football legends website showcasing 22 famous football players, their careers, achievements, and memorable moments.
 
 🌟 About The Project
 
@@ -29,13 +29,12 @@ Football-Legends/
 ├── index.html
 ├── index.css
 │
+├── ronaldo.html
+├── ronaldo.jpg
 ├── abouttrika.html
 ├── abouttrika.jpg
 ├── bellingham.html
 ├── bellingham.jpg
-├── casillas.html
-├── casillas.jpg
-│
 └── ... More player pages and images
 
 💻 How to Run
