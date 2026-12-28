@@ -10,7 +10,7 @@ The website provides individual pages for each player, featuring personal inform
 
 🚀 Features
 
-* Explore 23 legendary football players.
+* Explore 22 legendary football players.
 * Individual profile pages for every player.
 * Player photos and biographies.
 * Information about careers and achievements.
