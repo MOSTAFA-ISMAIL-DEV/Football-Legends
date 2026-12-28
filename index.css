@@ -1,0 +1,83 @@
+body { margin: 0; min-height: 100vh; background: #0d1b2a; color: white; text-align: center; font-family: "Arial Black", Arial, sans-serif; }
+h1 { font-size: clamp(32px, 6vw, 70px); color: #dbd9e3; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 20px; max-width: 1100px; margin: auto; }
+.card { height: 300px; display: flex; align-items: flex-end; justify-content: center; border: 2px solid #f1c40f; border-radius: 16px; overflow: hidden; background: #1b3a55 center top / cover; color: white; text-decoration: none; transition: 0.3s; }
+.card span { width: 100%; padding: 12px; background: rgba(0, 0, 0, 0.6); font-size: 24px; }
+.card:hover { transform: translateY(-8px); box-shadow: 0 0 23px #37ff8b; }
+.my-signature {
+  text-align: center;
+  padding: 20px;
+  color: rgba(255, 255, 255, 0.7);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.my-name { color: #ffffff; font-weight: bold; }
+/* === removing default button style ===*/
+.button {
+  margin: 0;
+  height: auto;
+  background: transparent;
+  padding: 0;
+  border: none;
+  cursor: pointer;
+}
+/* button styling */
+.button {
+  --border-right: 6px;
+  --text-stroke-color: rgba(255, 255, 255, 0.6);
+  --animation-color: #37ff8b;
+  --fs-size: 2em;
+  letter-spacing: 3px;
+  text-decoration: none;
+  font-size: var(--fs-size);
+  font-family: "Arial";
+  position: relative;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--text-stroke-color);
+}
+/* this is the text, when you hover on button */
+.hover-text {
+  position: absolute;
+  box-sizing: border-box;
+  content: attr(data-text);
+  color: var(--animation-color);
+  width: 0%;
+  inset: 0;
+  border-right: var(--border-right) solid var(--animation-color);
+  overflow: hidden;
+  white-space: nowrap;
+  transition: 0.5s;
+  -webkit-text-stroke: 1px var(--animation-color);
+}
+/* hover */
+.button:hover .hover-text {
+  width: 100%;
+  filter: drop-shadow(0 0 23px var(--animation-color));
+}
+
+
+/* انيميشن العنوان */
+h1 {
+  background: linear-gradient(90deg, #f1c40f, #ffffff, #37ff8b, #ffffff, #f1c40f);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: drop 1.2s ease-out, shine 4s linear infinite;
+}
+@keyframes drop {
+  0% { opacity: 0; transform: translateY(-80px) scale(0.6); letter-spacing: 20px; }
+  70% { opacity: 1; transform: translateY(8px) scale(1.05); }
+  100% { transform: translateY(0) scale(1); letter-spacing: normal; }
+}
+@keyframes shine {
+  to { background-position: 200% center; }
+}
+
+/* حسابي على انستا */
+.my-insta { display: inline-block; margin-top: 12px; color: #ffffff; font: bold 16px "Segoe UI", Arial, sans-serif; text-transform: none; text-decoration: none; }
+.my-insta:hover { color: #ff5c8a; }

@@ -1,0 +1,82 @@
+body {
+  color: rgb(255, 255, 255);
+  font-size: 28px;
+  text-transform: capitalize;
+  line-height: 40px;
+  background-color: #14324a;
+  background-image: var(--player-image);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-attachment: fixed;
+  background-position: center;
+  height: 100vh;
+  text-align: center;
+}
+.blur-layer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; backdrop-filter: blur(3px); background-color: rgba(0, 0, 0, 0.4); z-index: -1; }
+h1 { color: rgb(219, 217, 227); font-size: 70px; font-family: "Arial Black", sans-serif; text-transform: uppercase; text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); margin-top: 20px; margin-bottom: 10px; animation: fadeIn 5s ease-out; }
+h1 i { margin-top: 0 !important; padding-top: 0 !important; }
+h2 { margin: 1.2em 0 0.2em; color: #f1c40f; }
+p { margin: 0; }
+ul { margin-top: 0; margin-bottom: 0; padding-top: 0; }
+.ar { direction: rtl; text-align: right; }
+.en { direction: ltr; text-align: left; }
+hr { border: none; height: 5px; background-color: #f1c40f; width: 60%; margin: 20px auto; border-radius: 50px; box-shadow: 0px 0px 15px rgba(241, 196, 15, 0.5); }
+.my-signature { text-align: center; padding: 20px; color: rgba(255, 255, 255, 0.7); font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; font-size: 14px; letter-spacing: 1px; position: relative; z-index: 2; margin-top: 50px; border-top: 1px solid rgba(255, 255, 255, 0.1); }
+.my-name { color: #ffffff; font-weight: bold; text-transform: uppercase; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+.button { margin: 0; height: auto; background: transparent; padding: 0; border: none; cursor: pointer; --border-right: 6px; --text-stroke-color: rgba(255, 255, 255, 0.6); --animation-color: #37ff8b; --fs-size: 2em; letter-spacing: 3px; text-decoration: none; font-size: var(--fs-size); font-family: "Arial"; position: relative; text-transform: uppercase; color: transparent; -webkit-text-stroke: 1px var(--text-stroke-color); }
+.hover-text { position: absolute; box-sizing: border-box; color: var(--animation-color); width: 0%; inset: 0; border-right: var(--border-right) solid var(--animation-color); overflow: hidden; white-space: nowrap; transition: 0.5s; -webkit-text-stroke: 1px var(--animation-color); }
+.button:hover .hover-text { width: 100%; filter: drop-shadow(0 0 23px var(--animation-color)); }
+/* زرار الرجوع فوق على الشمال */
+.btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 3;
+  padding: 8px 22px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 26px;
+  color: #f1c40f;
+  background: rgba(0, 0, 0, 0.45);
+  border: 2px solid #f1c40f;
+}
+.btn::before {
+  content: "\2190  ";
+}
+.btn:hover {
+  color: #14324a;
+  background: #f1c40f;
+  box-shadow: 0 0 15px rgba(241, 196, 15, 0.7);
+  transform: translateX(-4px);
+}
+.insta { position: absolute; top: 20px; right: 20px; z-index: 3; padding: 8px 22px; border-radius: 50px; font: bold 18px/26px "Segoe UI", Arial, sans-serif; text-transform: none; text-decoration: none; transition: 0.3s; color: white; background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+.insta:hover { box-shadow: 0 0 15px #dc2743; }
+
+/* الصورة كاملة في النص، وخلفها نسخة مغبشة تملى الشاشة */
+body {
+  background-image: none;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: -40px;
+  z-index: -2;
+  background: var(--player-image) center top / cover no-repeat;
+  filter: blur(25px) brightness(0.6);
+}
+.blur-layer {
+  backdrop-filter: none;
+  background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    var(--player-image) center / contain no-repeat;
+}
+
+/* حسابي على انستا */
+.my-insta { display: inline-block; margin-top: 12px; color: #ffffff; font: bold 16px "Segoe UI", Arial, sans-serif; text-transform: none; text-decoration: none; }
+.my-insta:hover { color: #ff5c8a; }
+
+/* زرار الترجمه */
+html { scroll-behavior: smooth; }
+.translate { position: fixed; bottom: 20px; right: 20px; z-index: 5; padding: 10px 24px; border-radius: 50px; background: #f1c40f; color: #14324a; font: bold 18px "Segoe UI", Arial, sans-serif; text-decoration: none; box-shadow: 0 0 15px rgba(0, 0, 0, 0.5); }
+.translate:hover { background: #37ff8b; }
+
